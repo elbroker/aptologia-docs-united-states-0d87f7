@@ -1,0 +1,13 @@
+# Apartments for Rent in Walterboro, SC: 23 from $797
+
+> 23 rentals in Walterboro, SC, from $797. Median rent $1,150/month. Photos, beds, size and price, updated daily.
+
+## Key findings
+
+1. 23 rentals in Walterboro, SC, from $797. Median rent $1,150/month. Photos, beds, size and price, updated daily.
+2. How much does it cost to rent in Walterboro, SC? There are 23 apartments in Walterboro, SC for rent today, houses included. The median rent is $1,150 per month; 8 in 10 are between $900 and $1,540. Per sq ft: $1.40.
+3. How many rentals are there in Walterboro, SC? 23 active listings as of December 18, 2026, without duplicates.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/walterboro-sc](https://www.aptologia.com/us/rent/walterboro-sc)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
